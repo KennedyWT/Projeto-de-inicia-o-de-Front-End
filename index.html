@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Meta tags essenciais para o funcionamento do site -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site educacional personalizável para alunos do ensino médio">
+    <meta name="author" content="Aluno do Ensino Médio">
+    
+    <!-- Título da página - PERSONALIZE AQUI! -->
+    <title>Minha Matéria Favorita - [NOME DO ALUNO]</title>
+    
+    <!-- Link para o arquivo de estilos CSS, nessa parte é que acontece a ligação entre a nossa página HTML dos nossos estilos em CSS-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Container principal que centraliza todo o conteúdo -->
+    <div class="container">
+        
+        <!-- CABEÇALHO PRINCIPAL -->
+        <!-- Esta seção deve ser preenchida com a apresentação do aluno e sua matéria favorita -->
+        <header class="card-header" id="topo">
+            <div class="perfil-aluno">
+                <!-- Avatar personalizado - mude as iniciais! -->
+                <div class="avatar" aria-label="Avatar do aluno"> 
+                    <!-- Altere aqui se quiser deixar só suas iniciais ou uma imagem --> 
+                    <!-- Para usar uma imagem coloque a imagem dentro do projeto e coloque exatamente o nome da imagem entre aspas na parte de <img src = "AQUI!">   -->
+
+
+                    <span>OI</span>
+                    <!-- ou -->
+                    <!-- <img src="Artwork Japonês.gif" alt="Imagem do anime Berserk"> -->
+                </div>
+                <div class="info-aluno">
+                    <!-- PERSONALIZE: Adicione seu nome e matéria favorita -->
+                    <h1>Olá! Eu sou [SEU NOME]</h1> <!-- Coloque seu nome-->
+                    <p class="materia-favorita">Minha matéria favorita é: <strong>[SUA MATÉRIA]</strong></p> <!-- Coloque a sua matéria favorita-->
+                    <p class="descricao">Este é meu site pessoal onde compartilho meus interesses e aprendizados!</p> <!-- Aqui você deve escrever o que mais gosta na matéria e fale sobre o que aprendeu e gostaria de aprender-->
+                </div>
+            </div>
+        </header>
+
+        <!-- NAVEGAÇÃO INTERNA -->
+        <!-- Menu para navegar rapidamente entre as seções -->
+        <nav class="navegacao-interna" aria-label="Navegação do site">
+            <h2>📍 Navegue pelo meu site:</h2>
+            <ul class="menu-navegacao">
+                <li><a href="#sobre-materia">📚 Sobre minha matéria</a></li>
+                <li><a href="#preferencias">⭐ Preferências</a></li>
+                <li><a href="#metas">🎯 Metas</a></li>
+                <li><a href="#projetos">🚀 Projetos</a></li>
+                <li><a href="#recursos">🔗 Recursos úteis</a></li>
+            </ul>
+        </nav>
+
+        <!-- GRID PRINCIPAL DE CONTEÚDO -->
+        <main class="grid">
+            
+            <!-- SEÇÃO: SOBRE A MATÉRIA FAVORITA -->
+            <!-- Esta é a seção principal - personalize para sua matéria! -->
+            <section class="card span-12" id="sobre-materia" aria-labelledby="titulo-materia">
+                <h2 id="titulo-materia">📚 Por que amo [SUA MATÉRIA]</h2>
+                
+                <!-- ✏️ PERSONALIZE: Escreva sobre sua matéria favorita -->
+                <div class="conteudo-materia">
+                    <p><strong>O que mais me fascina:</strong></p>
+                    <p>
+                        [Escreva aqui o que você mais gosta na sua matéria. Por exemplo: 
+                        "A matemática me fascina porque posso resolver problemas complexos usando lógica e criatividade."]
+                    </p>
+                    
+                    <p><strong>Tópicos que mais me interessam:</strong></p>
+                    <div class="topicos-interesse">
+                        <!-- ✏️ ALTERE: Adicione os tópicos da sua matéria -->
+                        <span class="topico">Tópico 1</span>
+                        <span class="topico">Tópico 2</span>
+                        <span class="topico">Tópico 3</span>
+                        <span class="topico">Tópico 4</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO: PREFERÊNCIAS PESSOAIS -->
+            <section class="card span-4" id="preferencias" aria-labelledby="titulo-preferencias">
+                <h2 id="titulo-preferencias">⭐ Minhas Preferências</h2>
+                <ul class="lista-preferencias">
+                    <!-- ✏️ PERSONALIZE: Adicione suas preferências -->
+                    <li>🎬 Filme favorito: <strong>[Seu filme]</strong></li>
+                    <li>📖 Livro favorito: <strong>[Seu livro]</strong></li>
+                    <li>🎮 Jogo favorito: <strong>[Seu jogo]</strong></li>
+                    <li>🎵 Música favorita: <strong>[Sua música]</strong></li>
+                </ul>
+            </section>
+            
+            <!-- SEÇÃO: METAS ACADÊMICAS -->
+            <section class="card span-4" id="metas" aria-labelledby="titulo-metas">
+                <h2 id="titulo-metas">🎯 Minhas Metas</h2>
+                <ul class="lista-metas">
+                    <!-- ✏️ PERSONALIZE: Defina suas metas acadêmicas -->
+                    <li>Melhorar minhas notas em [matéria]</li>
+                    <li>Aprender mais sobre [tópico específico]</li>
+                    <li>Criar um projeto sobre [tema]</li>
+                    <li>Participar de [atividade/competição]</li>
+                </ul>
+            </section>
+
+            <!-- SEÇÃO: PERSONALIZAÇÃO VISUAL -->
+            <section class="card span-4" id="cores" aria-labelledby="titulo-cores">
+                <h2 id="titulo-cores">🎨 Personalize as Cores</h2>
+                <p>
+                    Caso queira mudar as cores do seu site abra o arquivo <code>style.css</code> 
+                    e altere as variáveis na seção <code>:root</code>.
+                </p>
+                <div class="paleta-cores">
+                    <div class="cor-exemplo cor-primaria" title="Cor primária"></div>
+                    <div class="cor-exemplo cor-secundaria" title="Cor secundária"></div>
+                    <div class="cor-exemplo cor-destaque" title="Cor de destaque"></div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO: PROJETOS E TRABALHOS -->
+            <section class="card span-8" id="projetos" aria-labelledby="titulo-projetos">
+                <h2 id="titulo-projetos">🚀 Meus Projetos</h2>
+                <div class="grid-projetos">
+                    <!-- ✏️ PERSONALIZE: Adicione seus projetos -->
+                    <div class="projeto-card">
+                        <h3>Projeto 1</h3>
+                        <p>Descrição do seu primeiro projeto relacionado à matéria.</p>
+                        <span class="status-projeto em-andamento">Em andamento</span>
+
+                    </div>
+
+                    <div class="projeto-card">
+                        <h3>Projeto 2</h3>
+                        <p>Descrição do seu segundo projeto.</p>
+                        <span class="status-projeto concluido">Concluído</span>
+                    </div>
+
+                    <div class="projeto-card">
+                        <h3>Projeto 3</h3>
+                        <p>Descrição do seu terceiro projeto.</p>
+                        <span class="status-projeto planejado">Planejado</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO: IMAGEM DO SEU PROJETO-->
+
+            <section class="card span-4 midia-projetos" aria-labelledby="titulo-midia-projetos">
+                <h2 id="titulo-midia-projetos">Imagem do Projeto</h2>
+                <!-- Coloque a imagem de sua preferência -->
+                <div class="slot-midia">
+                    <img src="Cemi_Gama.jpg" alt="Imagem da escola Cemi GAMA">
+                </div>
+
+                <!-- Se preferir só reservar sem imagem ainda:
+                <div class="slot-midia vazio">Clique para adicionar uma imagem</div>
+                -->
+            </section>
+
+
+            <!-- SEÇÃO: RECURSOS E LINKS ÚTEIS -->
+            <section class="card span-12" id="recursos" aria-labelledby="titulo-recursos">
+                <h2 id="titulo-recursos">🔗 Recursos Úteis para [SUA MATÉRIA]</h2>
+                
+                <div class="recursos-grid">
+                    <!-- ✏️ PERSONALIZE: Adicione recursos específicos da sua matéria, aqui tem alguns itens úteis que podem ajudar vocês a criarem o site de vocês-->
+                    <div class="categoria-recursos">
+                        <h3>📖 Materiais de Estudo</h3>
+                        <ul>
+                            <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools - HTML</a></li>
+                            <li><a href="https://www.w3schools.com/css/" target="_blank">W3Schools - CSS</a></li>
+                            <li><a href="#" target="_blank">Brasil Escola - [Sua matéria]</a></li>
+                            <li><a href="#" target="_blank">Mundo Educação - [Sua matéria]</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="categoria-recursos">
+                        <h3>🎥 Vídeos Educativos</h3>
+                        <ul>
+                            <li><a href="https://www.youtube.com/playlist?list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n" target="_blank">Curso em vídeo</a></li>
+                            <li><a href="#" target="_blank">Canal do YouTube 2</a></li>
+                            <li><a href="#" target="_blank">Canal do YouTube 3</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="categoria-recursos">
+                        <h3>🛠️ Ferramentas Online</h3>
+                        <ul>
+                            <li><a href="https://html-css-js.com/" target="_blank">Ferramenta Online de HTML e CSS</a></li>
+                            <li><a href="#" target="_blank">Ferramenta 2</a></li>
+                            <li><a href="#" target="_blank">Ferramenta 3</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="categoria-recursos">
+                        <h3>💻 Desenvolvimento Web</h3>
+                        <ul>
+                            <li><a href="https://developer.mozilla.org/pt-BR/docs/Learn/Getting_started_with_the_web/HTML_basics" target="_blank">MDN - HTML Básico</a></li>
+                            <li><a href="https://developer.mozilla.org/pt-BR/docs/Learn/CSS/First_steps/What_is_CSS" target="_blank">MDN - O que é CSS?</a></li>
+                            <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools - HTML</a></li>
+                            <li><a href="https://www.w3schools.com/css/" target="_blank">W3Schools - CSS</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- RODAPÉ -->
+        <footer>
+            <p>
+                ✨ Feito com HTML + CSS por <strong>[SEU NOME]</strong> • 
+                Última atualização: <span id="data-atualizacao">outubro/2024</span>
+            </p>
+            <p class="dica-footer">
+                💡 <strong>Dica:</strong> Personalize este site alterando os textos, cores e seções para refletir sua matéria favorita!
+            </p>
+        </footer>
+
+    </div>
+</body>
+</html>
